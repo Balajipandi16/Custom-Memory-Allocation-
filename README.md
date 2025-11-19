@@ -2,7 +2,6 @@
 
 A fully functional **free-list based custom memory allocator** implemented in modern C++. This project replaces the standard `malloc`, `free`, `calloc`, and `realloc` with a custom, OS-backed memory management system featuring coalescing, splitting, thread‑safety, and heap visualization.
 
-This project is designed to stand out in portfolios, resumes, and systems-level programming interviews.
 
 ---
 
