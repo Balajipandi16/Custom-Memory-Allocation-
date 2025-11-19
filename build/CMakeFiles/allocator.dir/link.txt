@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc liballocator.a CMakeFiles/allocator.dir/src/allocator.cpp.obj
+C:\msys64\ucrt64\bin\ranlib.exe liballocator.a

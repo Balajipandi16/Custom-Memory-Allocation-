@@ -1,0 +1,20 @@
+[
+{
+  "directory": "D:/Projects/CMA/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/allocator.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\allocator.dir\\src\\allocator.cpp.obj -c D:\\Projects\\CMA\\src\\allocator.cpp",
+  "file": "D:/Projects/CMA/src/allocator.cpp",
+  "output": "CMakeFiles/allocator.dir/src/allocator.cpp.obj"
+},
+{
+  "directory": "D:/Projects/CMA/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/demo.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\demo.dir\\examples\\main.cpp.obj -c D:\\Projects\\CMA\\examples\\main.cpp",
+  "file": "D:/Projects/CMA/examples/main.cpp",
+  "output": "CMakeFiles/demo.dir/examples/main.cpp.obj"
+},
+{
+  "directory": "D:/Projects/CMA/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/test_basic.dir/includes_CXX.rsp -g -std=c++17 -o CMakeFiles\\test_basic.dir\\tests\\test_basic.cpp.obj -c D:\\Projects\\CMA\\tests\\test_basic.cpp",
+  "file": "D:/Projects/CMA/tests/test_basic.cpp",
+  "output": "CMakeFiles/test_basic.dir/tests/test_basic.cpp.obj"
+}
+]

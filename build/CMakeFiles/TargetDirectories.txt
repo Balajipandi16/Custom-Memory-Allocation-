@@ -1,0 +1,5 @@
+D:/Projects/CMA/build/CMakeFiles/allocator.dir
+D:/Projects/CMA/build/CMakeFiles/demo.dir
+D:/Projects/CMA/build/CMakeFiles/test_basic.dir
+D:/Projects/CMA/build/CMakeFiles/edit_cache.dir
+D:/Projects/CMA/build/CMakeFiles/rebuild_cache.dir
